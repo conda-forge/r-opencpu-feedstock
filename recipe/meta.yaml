@@ -3,7 +3,7 @@
 
 package:
   name: r-opencpu
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 033d438b64ad966b4c7e46a26d3e7fbc61e7a3300aa93d2fe57e98dc5c557715
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
